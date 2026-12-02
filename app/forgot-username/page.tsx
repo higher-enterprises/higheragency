@@ -1,0 +1,2 @@
+import RecoveryShell from '../recovery-shell';import {RecoveryForm} from '../recovery-form';
+export default function Page(){return <RecoveryShell title="Recover your account" description="Your username is your registered email address. Enter an email you believe is associated with your account."><RecoveryForm/><p style={{marginTop:24}}>If you cannot remember your email address, contact your Higher Agency administrator to verify your identity and locate your account.</p></RecoveryShell>}

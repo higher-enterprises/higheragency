@@ -1,0 +1,414 @@
+[
+  {
+    "path": "tbbbq/brand/truly-blessed-bbq-4.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/brand/truly-blessed-bbq-b.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/brand/truly-blessed-bbq-c.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/brand/truly-blessed-bbq-e.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/brand/truly-blessed-bbq-f.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/brand/truly-blessed-bbq-g1.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/brand/truly-blessed-bbq-g2.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/brand/trulyblessedbbq-a.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-white-014.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-white-015.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-white-019.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-white-050.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-black-063.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-tan-065.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-black-066.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-tan-067.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-black-073.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-black-074.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-black-085.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-black-086.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-white-087.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-tan-088.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-tan-100.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/homepage-tan-112.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/comparison-boards/homepage-comparison-047.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/comparison-boards/homepage-comparison-113.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/comparison-boards/homepage-comparison-119.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/products/boards/product-concepts.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/packaging/boards/packaging-concepts.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/merch/boards/merchandise-concepts.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/spaces/boards/restaurant-concepts.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/dashboard/boards/digital-prototypes.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/boards/website-design-presentation.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/websites/boards/responsive-and-interior-presentation.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/packaging-merch-moodboard.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/creative-overview.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/brand-application-collage.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/brand-concepts.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/identity-selector.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/overview-dark.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/overview-light.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/overview-alternative.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/overview-light-alternative.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/dashboard-dark.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/dashboard-grid.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/dashboard-physical.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/login-client.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/creative-overview-alt.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/digital-overview-alt.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/physical-overview-alt.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/presentation-references/packaging-merch-moodboard-alt.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/spaces/existing-teasers/sign.webp",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/products/existing-teasers/sauce.webp",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/spaces/existing-teasers/interior.webp",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/merch/existing-teasers/cap.webp",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/products/existing-teasers/earlier-sauce.webp",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/merch/existing-teasers/earlier-cap.webp",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/spaces/existing-teasers/earlier-sign.webp",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/spaces/existing-teasers/earlier-interior.webp",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/teasers/existing-teasers/earlier-background.webp",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-002.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-003.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-005.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-006.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-021.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-023.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-024.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-025.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-026.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-027.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-028.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-029.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-030.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-031.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-032.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-033.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-034.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-035.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-036.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-037.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-038.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-039.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-040.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-042.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-043.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-044.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-045.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-048.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-051.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-078.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-082.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-084.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-094.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-107.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-108.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-111.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-156.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-157.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-160.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-162.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-163.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-165.png",
+    "status": "verified"
+  },
+  {
+    "path": "tbbbq/archive/identity-explorations/exploration-199.png",
+    "status": "verified"
+  }
+]

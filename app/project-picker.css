@@ -1,0 +1,17 @@
+/* Scoped to the administrator project directory; client layout unchanged. */
+.had-dashboard .had-project-picker-admin { max-width: 1440px; padding: 48px 32px 64px; }
+.had-project-picker-admin > h1 { margin: 16px 0 12px; line-height: 1.15; }
+.had-project-picker-admin > p { margin: 0; font-size: 16px; line-height: 1.5; }
+.had-project-picker-admin .had-project-filters { display: grid; grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr)); gap: 12px; align-items: center; margin: 28px 0 0; }
+.had-project-picker-admin .had-project-filter { min-width: 0; }
+.had-dashboard .had-project-picker-admin .had-project-filter :is(input, select) { display: block; width: 100%; min-width: 0; height: 46px; margin: 0; padding: 0 14px; border: 1px solid #d6d6d6; border-radius: 8px; background: #fff; color: #252525; font: 400 14px/1.4 Arial, sans-serif; box-shadow: none; box-sizing: border-box; }
+.had-dashboard .had-project-picker-admin .had-project-filter select { appearance: none; padding-right: 36px; cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23555555' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 12px center; }
+.had-dashboard .had-project-picker-admin .had-project-filter :is(input, select):focus { outline: 2px solid #f56600; outline-offset: 2px; border-color: #f56600; }
+.had-project-picker-admin .had-project-grid { margin-top: 24px; gap: 24px; }
+.had-project-picker-admin .had-project-grid .had-card-copy { padding: 18px 20px 20px; }
+.had-project-picker-admin .had-card-copy small { display: block; margin-bottom: 8px; color: #666; font-size: 12px; }
+.had-project-picker-admin .had-card-copy h2 { font-size: 15px; margin-bottom: 8px; }
+.had-project-picker-admin .had-card-copy p { font-size: 14px; line-height: 1.5; margin-bottom: 12px; }
+.had-project-picker-admin .had-card-copy > span { display: inline-block; font-size: 14px; font-weight: 600; }
+@media (max-width: 900px) { .had-project-picker-admin .had-project-filters { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media (max-width: 520px) { .had-dashboard .had-project-picker-admin { padding: 28px 16px; } .had-project-picker-admin .had-project-filters { grid-template-columns: 1fr; } }

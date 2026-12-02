@@ -1,0 +1,26 @@
+begin;
+create table public.clients(id uuid primary key default gen_random_uuid(),name text not null,slug text unique not null);
+create table public.portal_domains(hostname text primary key,client_id uuid not null references public.clients on delete cascade,display_name text not null,service text not null check(service in ('agency','digital','physical')),accent text default '#b54c23',teaser_paths text[] default '{}');
+create table public.client_members(client_id uuid references public.clients on delete cascade,user_id uuid references auth.users on delete cascade,primary key(client_id,user_id));
+create table public.projects(id uuid primary key default gen_random_uuid(),client_id uuid not null references public.clients on delete cascade,name text not null,published boolean not null default false,created_at timestamptz default now());
+create table public.project_sections(id uuid primary key default gen_random_uuid(),project_id uuid not null references public.projects on delete cascade,slug text not null,title text not null,description text,service text not null default 'agency',position int not null default 0,unique(project_id,slug));
+create table public.concepts(id uuid primary key default gen_random_uuid(),section_id uuid not null references public.project_sections on delete cascade,title text not null,position int default 0,unique(id,section_id));
+create table public.artifacts(id uuid primary key default gen_random_uuid(),section_id uuid not null references public.project_sections on delete cascade,concept_id uuid,title text not null,variant text,mime_type text not null,storage_path text not null unique,position int default 0,foreign key(concept_id,section_id) references public.concepts(id,section_id));
+alter table public.clients enable row level security;
+alter table public.portal_domains enable row level security;
+alter table public.client_members enable row level security;
+alter table public.projects enable row level security;
+alter table public.project_sections enable row level security;
+alter table public.concepts enable row level security;
+alter table public.artifacts enable row level security;
+create policy own_membership on public.client_members for select to authenticated using(user_id=auth.uid());
+create policy client_read on public.clients for select to authenticated using(exists(select 1 from public.client_members m where m.client_id=id and m.user_id=auth.uid()));
+-- Domain records contain public teaser metadata only, never confidential information.
+create policy domain_read on public.portal_domains for select to anon,authenticated using(true);
+create policy project_read on public.projects for select to authenticated using(published and exists(select 1 from public.client_members m where m.client_id=projects.client_id and m.user_id=auth.uid()));
+create policy section_read on public.project_sections for select to authenticated using(exists(select 1 from public.projects p where p.id=project_id));
+create policy concept_read on public.concepts for select to authenticated using(exists(select 1 from public.project_sections s where s.id=section_id));
+create policy artifact_read on public.artifacts for select to authenticated using(exists(select 1 from public.project_sections s where s.id=section_id));
+insert into storage.buckets(id,name,public) values ('client-artifacts','client-artifacts',false),('client-teasers','client-teasers',true);
+create policy artifact_download on storage.objects for select to authenticated using(bucket_id='client-artifacts' and exists(select 1 from public.artifacts a where a.storage_path=name));
+commit;

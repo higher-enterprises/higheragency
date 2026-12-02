@@ -1,0 +1,18 @@
+import nextEnv from '@next/env';
+import {createClient} from '@supabase/supabase-js';
+import {readFile} from 'node:fs/promises';
+nextEnv.loadEnvConfig(process.cwd());
+const db=createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.SUPABASE_SERVICE_ROLE_KEY,{auth:{persistSession:false,autoRefreshToken:false}});
+const check=r=>{if(r.error)throw Error(r.error.message);return r.data};
+const c=check(await db.from('clients').select('id').eq('slug','tbbbq').single());
+const p=check(await db.from('projects').select('id').eq('client_id',c.id).eq('presentation_slug','sauce').single());
+const s=check(await db.from('project_sections').select('id').eq('project_id',p.id).eq('slug','brand').single());
+const i=check(await db.from('visual_identities').select('id').eq('project_id',p.id).eq('title','Client-supplied sauce identity').single());
+const path='tbbbq/sauce/brand/client-logo.png', bytes=await readFile(new URL('../assets/sauce-logo.png',import.meta.url));
+const bucket=db.storage.from('client-artifacts');if(check(await db.storage.getBucket('client-artifacts')).public)throw Error('Bucket must be private');
+const result=await bucket.upload(path,bytes,{contentType:'image/png',upsert:false});if(result.error&&!/already exists|duplicate/i.test(result.error.message)&&String(result.error.statusCode)!=='409')throw Error(result.error.message);
+const remote=check(await bucket.download(path));if(!bytes.equals(Buffer.from(await remote.arrayBuffer())))throw Error('Existing logo differs; preserved');
+let a=check(await db.from('artifacts').select('id,section_id,identity_id').eq('storage_path',path).maybeSingle());
+if(!a)a=check(await db.from('artifacts').insert({section_id:s.id,identity_id:i.id,title:'Client-supplied sauce logo',mime_type:'image/png',storage_path:path,position:1}).select('id,section_id,identity_id').single());
+if(a.section_id!==s.id||a.identity_id!==i.id)throw Error('Existing logo association differs');
+check(await db.from('visual_identities').update({logo_asset_id:a.id}).eq('id',i.id));console.log('Sauce logo registered.');

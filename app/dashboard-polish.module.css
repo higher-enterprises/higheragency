@@ -1,0 +1,13 @@
+.root :global(.had-banner-copy){width:100%;max-width:none;min-width:0;flex:1 1 100%}.root :global(.had-banner h1){width:100%;max-width:none;font-size:clamp(26px,2.7vw,52px);line-height:1.12;letter-spacing:0;white-space:nowrap;margin:14px 0}.root :global(.had-banner p){max-width:650px}.root :global(.had-session){display:flex;align-items:center;gap:10px;font-size:13px}.root :global(.had-session strong){display:block;font-size:13px;line-height:1.4}.root :global(.had-session small){display:block;font-size:11px;line-height:1.5}.root :global(.had-online){display:block;width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:#279653}.root :global(.had-client-profile){display:flex;flex-direction:column;align-items:center;gap:12px;padding:12px 16px 20px;border-bottom:1px solid #eee;text-align:center}.root :global(.had-client-photo),.root :global(.had-client-placeholder){width:112px;height:112px;border-radius:50%;object-fit:cover;background:#f3f3f3}.root :global(.had-client-placeholder){display:grid;place-items:center;font-size:36px;color:#888}.root :global(.had-client-logo){max-width:150px;max-height:80px;object-fit:contain}.root :global(.had-side){display:flex;flex-direction:column;gap:20px}.root :global(.had-secondary){margin-top:auto;border-top:1px solid #ddd;padding-top:18px}@media(max-width:900px){.root :global(.had-banner h1){white-space:normal;overflow-wrap:anywhere}}@media(max-width:640px){.root :global(.had-client-profile){display:none}}
+
+.root :global(.had-top .had-switch){flex:0 1 270px;width:270px;min-width:0;max-width:270px}
+.root :global(.had-top .had-switch summary){height:58px;min-height:58px;padding:8px 12px;gap:10px}
+.root :global(.had-top .had-switch summary > span:first-of-type){flex:1;min-width:0}
+.root :global(.had-top .had-switch summary img){width:44px;flex:0 0 44px;height:40px}
+.root :global(.had-top .had-options){min-width:100%;width:max-content;max-width:min(340px,90vw);z-index:40}
+.root :global(.had-top .had-options a){font-size:14px;white-space:normal}
+.root :global(.had-top .had-session){margin-left:auto}
+.root :global(.had-client-profile-brand){display:block;width:100%;max-width:240px;height:160px;object-fit:contain}
+.root :global(.had-client-logo){width:100%;max-width:220px;max-height:130px;object-fit:contain}
+.root :global(.had-client-photo),.root :global(.had-client-placeholder){width:144px;height:144px}
+@media(max-width:1000px){.root :global(.had-top .had-switch){flex:0 1 230px;width:230px;max-width:230px}}

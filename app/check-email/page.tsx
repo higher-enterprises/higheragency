@@ -1,0 +1,2 @@
+import RecoveryShell from '../recovery-shell';import Link from 'next/link';
+export default function Page(){return <RecoveryShell title="Check your email" description="If an account exists and the request was accepted, a recovery email will arrive shortly. Check your spam folder as well."><div className="ha-recovery-links"><Link href="/forgot-password">Request another email</Link></div></RecoveryShell>}
